@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gym Admission Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <div class="card">
+      <header class="hero">
+        <h1>Gym Membership</h1>
+        <p class="subtitle">Join our fitness community today!</p>
+      </header>
+
+      <form id="gym-form" class="gym-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input id="name" type="text" placeholder="Enter your full name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input id="phone" type="tel" placeholder="Enter your phone number" required />
+        </div>
+
+        <div class="form-group">
+          <label for="plan">Membership Plan</label>
+          <select id="plan" required>
+            <option value="">Select a plan</option>
+            <option value="basic">Basic - 30/month</option>
+            <option value="premium">Premium - 50/month</option>
+            <option value="vip">VIP - 80/month</option>
+          </select>
+        </div>
+
+        <button type="submit">Submit Application</button>
+      </form>
+
+      <div id="result" class="result"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
